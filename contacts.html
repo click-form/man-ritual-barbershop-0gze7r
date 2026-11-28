@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Man Ritual Barbershop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Man Ritual</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="contacts_page_title">Контакти</h1>
+                <p data-i18n="contacts_page_subtitle">Чекаємо на вас у нашому барбершопі</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container contacts-grid">
+                <div class="contacts-info">
+                    <div class="contact-card">
+                        <h3 data-i18n="contact_address_title">Адреса</h3>
+                        <p data-i18n="footer_address">вулиця Миру, 10, Мукачево, Закарпатська область, Україна, 89600</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Телефон</h3>
+                        <p><a href="tel:+380509099333">+380 50 909 9333</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h3 data-i18n="footer_hours_title">Графік роботи</h3>
+                        <p data-i18n="footer_hours">Пн-Пт: 09:00 – 22:00<br>Сб-Нд: 09:00 – 20:00</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3 data-i18n="contact_map_title">Карта</h3>
+                        <p><a href="https://www.google.com/maps/place/Man+Ritual+Barbershop/@48.4435,22.7162,17z" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="btn_open_maps">Відкрити в Google Maps</a></p>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2638.1!2d22.7162!3d48.4435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDI2JzM2LjYiTiAyMjTCsDQyJzU4LjMiRQ!5e0!3m2!1suk!2sua!4v1!5m2!1suk!2sua" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Man Ritual Barbershop</h3>
+                <p data-i18n="footer_address">вулиця Миру, 10, Мукачево, Закарпатська область, Україна, 89600</p>
+                <p><a href="tel:+380509099333">+380 50 909 9333</a></p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p data-i18n="footer_hours">Пн-Пт: 09:00 – 22:00<br>Сб-Нд: 09:00 – 20:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 Man Ritual Barbershop. <span data-i18n="rights">Всі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
